@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ | Research Collaboration</title>
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+
+   
+    <header>
+        <h2 class="logo">ResearchCollab</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="collaborate.html">Collaborate</a></li>
+               
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="page-title">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common queries</p>
+    </section>
+
+    
+    <section class="faq-section">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How do I join a research project?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    You can join a research project by registering on the platform,
+                    browsing available projects, and submitting a collaboration request
+                    through the collaboration form.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Is this platform free to use?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes, the Research Collaboration platform is completely free
+                    for students, researchers, and educational institutions.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Who can collaborate on this platform?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Students, researchers, faculty members, and institutions
+                    interested in collaborative research can use this platform.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do I need prior research experience?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    No prior experience is required. Beginners can also collaborate
+                    and learn through teamwork with experienced researchers.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+  
+    <footer>
+        <p>© 2025 ResearchCollab. All Rights Reserved.</p>
+    </footer>
+
+    
+    <script>
+        const questions = document.querySelectorAll(".faq-question");
+
+        questions.forEach(question => {
+            question.addEventListener("click", () => {
+                question.classList.toggle("active");
+                const answer = question.nextElementSibling;
+
+                if (answer.style.maxHeight) {
+                    answer.style.maxHeight = null;
+                } else {
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+                }
+
+                question.querySelector("span").textContent =
+                    question.classList.contains("active") ? "-" : "+";
+            });
+        });
+    </script>
+
+</body>
+</html>
